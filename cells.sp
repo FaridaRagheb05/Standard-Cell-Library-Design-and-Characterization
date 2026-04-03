@@ -19,7 +19,7 @@
 
 * ============================================================
 * INVERTERS
-* Sizing: NMOS W=0.42*x, PMOS W=1.00*x (x = drive strength)
+* Sizing: NMOS W=0.42*x, PMOS W=1.00*x
 * PDN: 1 NMOS, R_eq = R_NMOS_base
 * PUN: 1 PMOS, R_eq = R_PMOS_base (sized by Kp)
 * ============================================================
